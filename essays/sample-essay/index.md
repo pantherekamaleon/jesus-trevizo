@@ -59,7 +59,8 @@ Use a sentence or two here to introduce the clip and say why you chose it.
 
 
 Paragraph 4  
- 
+ All of the greatest things ever passed down to me were the food there so many types of food. 
+Some of them are Italian and Mexican dishes; I can name a few since we never had a family heirloom ever or something was passed down in the family. But food like homemade Mexican tacos and chellatha de reja. Some of the things passed down in my family are some old recipes from the 1800s, including another food item, which is some candy bread, which is really good to think of like a biscuit but very sweet. And another food item I like very much is tamales, which to me are to die for 
 
 ## Subheader 4: Identity and Place in U.S. Soceity
 
@@ -68,8 +69,7 @@ In their place in US society, think of it like a black sheep in a white sheep yo
 
 
 
-All of the greatest things ever passed down to me were the food there so many types of food. 
-Some of them are Italian and Mexican dishes; I can name a few since we never had a family heirloom ever or something was passed down in the family. But food like homemade Mexican tacos and chellatha de reja. Some of the things passed down in my family are some old recipes from the 1800s, including another food item, which is some candy bread, which is really good to think of like a biscuit but very sweet. And another food item I like very much is tamales, which to me are to die for 
+
 
 
 ## My conclusion about my family history
