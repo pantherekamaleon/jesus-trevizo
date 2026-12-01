@@ -53,7 +53,7 @@ This is a deep dive on how my parents immigrated in great detail, which explains
 
 
 
-How my family migrated: the reason is to get better opportunities and money. They decided they would hide in a truck and hide from the border patrol, and after a couple more hours they got it out of the truck from what they were hiding from, and they were in America, which is the height of US immigration, which was passed down from Bill Clinton in 1996; the reason was “crack down on illegal immigration at the border, in the workplace, and in the criminal justice system,” which they believed at that time was stealing Americans' jobs.
+How my family migrated: the reason is to get better opportunities and money. They decided they would hide in a truck and hide from the border patrol, and after a couple more hours they got it out of the truck from what they were hiding from, and they were in America, which is the height of US immigration, which was passed down from Bill Clinton in 1996; the reason was “crack down on illegal immigration at the border, in the workplace, and in the criminal justice system,” which they believed at that time, they where stealing Americans jobs.
 
 
 
@@ -97,7 +97,7 @@ They used in Chihuahua and how they got into Mexico, whose official reason is th
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-What it really means to be a Mexican and to my family thier is alot of thing to be proud of. Like the food, culture, music, and what we want through to me is all that, but to be proud that this community had a compass. In all my family life, they loved dancing to their music, and almost every day they do karaoke to Vicente Fernández. And their food is the most delicious food I have tasted; whoever made it is a genius. The communities, like true in their core, are some of the proudest people i a have ever met. 
+What it really means to be a Mexican, and to my family thier is a lot of thing to be proud of. Like the food, culture, music, and what we want through to me is all that, but to be proud that this community had a compass. In all my family life, they loved dancing to their music, and almost every day they do karaoke to Vicente Fernández. And their food is the most delicious food I have tasted; whoever made it is a genius. The communities, in their core of mexican, are some of the proudest people I have ever met. 
 
 
 ## Subheader 5: What this project taught me 

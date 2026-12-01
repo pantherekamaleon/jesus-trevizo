@@ -83,12 +83,12 @@ Some of them are Italian and Mexican dishes; I can name a few since we never had
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+my family anadoctal data and their names redacted interviewed in 11/29/26
 
 ### Secondary sources
 
-Gjerde, Jon. *Major Problems in American Immigration and Ethnic History: Documents and Essays.* Houghton Mifflin, 1998.
+Lonesome Memorials #18: The Mournful and Grieving Treviso, Italy, Memorial to the Fallen. (n.d.). https://roadstothegreatwar-ww1.blogspot.com/2025/10/lonesome-memorials-17-mournful-and.html
 
-Hong Kingston, Maxine. *China Men.* Alfred A. Knopf, 1980.
+Wikipedia contributors. (2026, November 19). Republic of Venice. Wikipedia. https://en.wikipedia.org/wiki/Republic_of_Venice
 
-Yung, Judy. *Unbound Feet: A Social History of Chinese Women in San Francisco.* University of California Press, 1995. 
+. 
