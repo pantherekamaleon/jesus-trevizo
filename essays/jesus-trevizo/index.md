@@ -7,7 +7,7 @@
 layout: essay
 
 # Title of your project
-title:  "my famliy"
+title:  "my famliy imgration"
 
 # Your name and course (shown under the title)
 student: "jesus"
