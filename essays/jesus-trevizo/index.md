@@ -10,7 +10,7 @@ layout: essay
 title:  "my famliy"
 
 # Your name and course (shown under the title)
-student: "jesus Trevizo"
+student: "jesus"
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
@@ -45,11 +45,16 @@ lead-image-caption: "this house is the first stop and only place they only had w
   ============================================================
 {% endcomment %}
 
-This is a sample introduction. In a finished essay, this paragraph introduces readers to your family migration story:  naming who they are and their relationship to the student, why they moved, where they moved from and where they settled.It names the people and places and gives just enough background to make readers curious. A student would write about 100 to 120 words here. 
 
-## Subheader 1: my own famliy history (4-8 words)
+This is a deep dive on how my parents immigrated in great detail, which explains how they did it and why they did it. Which also contains some details left out and how they grew up and how difficult being in Mexico was and what they wished they could really have. When they got the opportunity if they want to go to Mexico.
 
-This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+
+## Subheader 1: how they immigrated and why
+
+
+
+How my family migrated: the reason is to get better opportunities and money. They decided they would hide in a truck and hide from the border patrol, and after a couple more hours they got it out of the truck from what they were hiding from, and they were in America, which is the height of US immigration, which was passed down from Bill Clinton in 1996; the reason was “crack down on illegal immigration at the border, in the workplace, and in the criminal justice system,” which they believed at that time was stealing Americans' jobs.
+
 
 
 ## Subheader 2: my own histroy and how they impact it (4-8 words)
@@ -59,19 +64,19 @@ This section draws upon secondary sources and class materials to explain how the
   VIDEO: to use YouTube instead, delete the audio block and paste this in its place:
 
   {% include essay/video.html
-    url="https://www.youtube.com/watch?v=XXXXXXXXXXX"
-    caption="10-25 words: who is speaking, what they describe, and a citation."
+    url="https://www.youtube.com/watch?v=A8rFyD0UFc8"
+    caption="10-25 words: It tells how the immigrants and how they get over the border.
   %}
 {% endcomment %}
 
 {% include essay/audio.html
   file="audio/sample-clip.wav"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
+  caption= it was reported by CNN on how the imgrates passed through the border and how hursh the condedtion they faced. The video was made 2014 which is made from Gary Tuchman
 %}
 
 Use a sentence or two to introduce the clip and explain why you chose it.
 
-This sample paragraph describes the journey as a whole. Draw upon your oral history to discuss the personal goals for the family members moving to a different geographic area. Were there personal push (motivations to leave), pull (motivations to move to the destination), or chain migration (family/community connections) factors for migration? What specific opportunities, challenges, disruptions, changes resulted for specific famliy members? How did it meet expectations or require adjustments? Be as specific as you can.  Cite relevant class sources explains how this relates to broader patterns of migration history using  Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+They used in Chihuahua and how they got into Mexico, whose official reason is that they needed better opportunities and money to raise their own family because they wanted a happy family. To my parents, all they really wanted was to have the American dream in their hands. They have worked and faced a lot of ridicule from other races, especially whites, who they get harassed by more than any other race. This reminds me that I too am an American who has also faced harassment like "how could she expect to understand the democratic principles of living without being able to understand the English language."
 
 
 ## Subheader 3:  the music from vencite ferndanez 
@@ -82,9 +87,9 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
 
- This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+ This song is really special because it's what pushed my family even further from the Mexican king himself. Vencite ferndanez which amercains terms mexican elvies in those times and still is really famous today. If he had been alive in the 1990s, he would have been a staple in Mexican culture and also has a star in the hall of fame, which is an extremely proud moment from his life, he stated once. And his music has power because some of his songs are talking about his life story and how much he wants it back, like Volver, Volver, which was in 1972. which was the biggest hit he ever had in his own music career.
 
-## Subheader 4: 4-8 what it means being mexican
+## Subheader 4: what it means being mexican
 
 {% include essay/figure.html
   image="/essays/template/images/placeholder.svg"
@@ -92,12 +97,12 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+What it really means to be a Mexican and to my family thier is alot of thing to be proud of. Like the food, culture, music, and what we want through to me is all that, but to be proud that this community had a compass. In all my family life, they loved dancing to their music, and almost every day they do karaoke to Vicente Fernández. And their food is the most delicious food I have tasted; whoever made it is a genius. The communities, like true in their core, are some of the proudest people i a have ever met. 
 
 
 ## Subheader 5: What this project taught me 
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+ When typing all of this and learning how proud my own family is, it is extremely good to know that. My family is like this, and what they liked makes me closer to the Mexican side of myself 
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
@@ -109,8 +114,13 @@ This concluding section addresses your experience of doing this project. What di
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Wikipedia contributors. (2026, October 14). Illegal Immigration Reform and Immigrant
+Responsibility Act of 1996. Wikipedia.
+https://en.wikipedia.org/wiki/Illegal_Immigration_Reform_and_Immigrant_Responsibility_Act_
+of_1996
+
+
 
 ### Secondary sources
+[I too, am an American], essay by Kiyoko Kasai, Sequoia High School class of 1942 — Calisphere https://calisphere.org/item/8b98829e1b122592b061031a4ea5e5b5/
 
-List the articles, books, and class readings you cited, in Chicago style.

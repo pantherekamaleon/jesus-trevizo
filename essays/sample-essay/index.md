@@ -30,7 +30,7 @@ lead-image-caption: "Sample text."
 # draft: true
 ---
 
-How my great-great-grandparents started is that they wanted a small village called Treviso. They were there for years until World War I started, and Italy took over the small village named Treviso, which in Italian means radicchio. So my ancestors lived in the small village, including the fact that all mygreat-great-great-uncless used to live there. Which means I could have more unknown families in that town alone,e which is around 2thousanded people; related to me, it is ruled under the provincial center under the rule of the Republic of Venice. My people were extremely loyal to the Republic of Venice; they have been loyal since 1300-1800 they have all been too loyal, in my personal opinion.
+How my great-great-grandparents started is that they wanted a small town called Treviso. They were there for years until World War I started, and Italy took over the small village named Treviso, which in Italian means radicchio. So my ancestors lived in the small town, including the fact that all mygreat-great-great-uncless used to live there. Which means I could have more unknown families in that town alone,e which is around 2thousanded people; related to me, it is ruled under the provincial center under the rule of the Republic of Venice. My people were extremely loyal to the Republic of Venice; they have been loyal since 1300-1800 they have all been too loyal, in my personal opinion.
 .
 
 ## A Radical my great-great-grandfather
@@ -58,18 +58,26 @@ Use a sentence or two here to introduce the clip and say why you chose it.
 ## Subheader 3: Object of importance 
 
 
-Paragraph 4 (125-175) What object is significant to your family migration story and why? What does this tell us about what the family values about its migration story? 
+Paragraph 4  
  
 
 ## Subheader 4: Identity and Place in U.S. Soceity
 
-My siblings and cousins and I knew our grandfather as Gon Gon -- the name of our mothers' father. My mother and her siblings called him Pa. We still are not certain about what name my grandfather was given at birth. His entry card and naturalization papers read Wing Ak Fong. We believe he purchased that identity and the papers in order to enter the United States. He also went by Henry Fong, the name already on the window of the first laundry he rented.  Many of his neighbors and employers knew him as Henry; this was the name he was known as when he became a waiter at a restaurant after losing his laundry to the city by eminent domain.  When he signed his name in roman letters, he would sign Q.Z. Fong, for Quong Zong Fong. That is what my aunts placed on his gravestone. 
 
-Paragraph 5 (125-175 words). How does your family's experiences of belonging and/or identification compare with the migration stories we studied in class? Name specific similarities and differences, and cite the class materials you are drawing on.
+In their place in US society, think of it like a black sheep in a white sheep you can feel outplaces. That's how they really feel when they are outside their house, which is a very sad thing to say. But it's very true they encounter law enforcement every single day, which they harresed my family in the 1990s. They called the cops on them because they were talking in a restaurant, and the police forced them to get out of the restaurant.
 
-## Concluding subheader of your choice
 
-Final paragraph (70-85 words). Reflect on what you learned about your family, about migration, and about U.S. history by doing this project.
+
+All of the greatest things ever passed down to me were the food there so many types of food. 
+Some of them are Italian and Mexican dishes; I can name a few since we never had a family heirloom ever or something was passed down in the family. But food like homemade Mexican tacos and chellatha de reja. Some of the things passed down in my family are some old recipes from the 1800s, including another food item, which is some candy bread, which is really good to think of like a biscuit but very sweet. And another food item I like very much is tamales, which to me are to die for 
+
+
+## My conclusion about my family history
+
+ From learning about how my family started and how they got treated, I am not that surprised, although I am 100 percent outraged. But as my mother told me to let it go is the best desince which she does not like fighting with other people. But I very much like to think about how I would feel in those times; maybe I would be very mad at the officer.
+
+
+
 
 ## References
 
