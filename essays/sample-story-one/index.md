@@ -1,7 +1,7 @@
 ---
 layout: essay
-title: "Sample Essay: Final Project Template"
-student: "Student Name"
+title: "how my first genertions family got to america"
+student: "jesus"
 course: "US Immigration History, Fall 2026"
 kicker: "Sample Essay"
 summary: "A placeholder essay showing how a family story about migrating for economic opportunity might be organized."

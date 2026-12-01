@@ -10,7 +10,7 @@ layout: essay
 title: "my ancsters how we started"
 
 # Your name and course (shown under the title)
-student: jesus trevizo
+student: jesus
 course: "US Immigration History, Fall 2026"
 
 # Small label on the home page card, e.g. "Village to City"
