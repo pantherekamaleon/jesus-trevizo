@@ -57,13 +57,13 @@ How my family migrated: the reason is to get better opportunities and money. The
 
 
 
-## Subheader 2: my own histroy and how they impact it (4-8 words)
+## Subheader 2: my own history and how they impact it
 
 {% comment %}
   AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
   VIDEO: to use YouTube instead, delete the audio block and paste this in its place:
 
-{% include figure.html url="https://www.youtube.com/watch?v=A8rFyD0UFc8" caption="10-25 words: It tells how the immigrants and how they get over the border." %}
+ {% include essay/video.html url="" caption="10-25 words: It tells how the immigrants and how they get over the border." %}
 
 {% endcomment %}
 
