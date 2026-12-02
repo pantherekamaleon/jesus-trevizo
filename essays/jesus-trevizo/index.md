@@ -67,10 +67,8 @@ How my family migrated: the reason is to get better opportunities and money. The
 
 {% endcomment %}
 
-{% include essay/audio.html
-  file="audio/sample-clip.wav"
-  caption= it was reported by CNN on how the imgrates passed through the border and how hursh the condedtion they faced. The video was made 2014 which is made from Gary Tuchman
-%}
+{% include essay/audio.html file="audio/sample-clip.wav" caption="It was reported by CNN on how the immigrants passed through the border and how harsh the conditions they faced. The video was made in 2014 by Gary Tuchman." %}
+
 
 Use a sentence or two to introduce the clip and explain why you chose it.
 
