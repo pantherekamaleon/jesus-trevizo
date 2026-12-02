@@ -64,7 +64,7 @@ How my family migrated: the reason is to get better opportunities and money. The
   VIDEO: to use YouTube instead, delete the audio block and paste this in its place:
 
   {% include essay/video.html
-    url="https://www.youtube.com/watch?v=A8rFyD0UFc8"
+    url=""
     caption="10-25 words: It tells how the immigrants and how they get over the border.
   %}
 {% endcomment %}
