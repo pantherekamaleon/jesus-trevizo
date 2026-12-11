@@ -21,7 +21,7 @@ summary: "My family immgration and how they started"
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: assets/images/caption.jpg
+lead-image: /assets/images/caption.jpg
 lead-image-alt: "the place when it started"
 lead-image-caption: "this house is the first stop and only place they only had when immgrated."
 
@@ -59,18 +59,8 @@ How my family migrated: the reason is to get better opportunities and money. The
 
 ## Subheader 2: my own history and how they impact it
 
-{% comment %}
-  AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
-  VIDEO: to use YouTube instead, delete the audio block and paste this in its place:
-
- {% include essay/video.html url="" caption="10-25 words: It tells how the immigrants and how they get over the border." %}
-
-{% endcomment %}
-
-{% include essay/audio.html file="audio/sample-clip.wav" caption="It was reported by CNN on how the immigrants passed through the border and how harsh the conditions they faced. The video was made in 2014 by Gary Tuchman." %}
 
 
-Use a sentence or two to introduce the clip and explain why you chose it.
 
 They used in Chihuahua and how they got into Mexico, whose official reason is that they needed better opportunities and money to raise their own family because they wanted a happy family. To my parents, all they really wanted was to have the American dream in their hands. They have worked and faced a lot of ridicule from other races, especially whites, who they get harassed by more than any other race. This reminds me that I too am an American who has also faced harassment like "how could she expect to understand the democratic principles of living without being able to understand the English language."
 
@@ -78,7 +68,7 @@ They used in Chihuahua and how they got into Mexico, whose official reason is th
 ## Subheader 3:  the music from vencite ferndanez 
 
  {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="/assets/images/safasfdsfasfsa.jpg"
   alt="Placeholder for a photograph of an important object or place"
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
@@ -88,7 +78,7 @@ They used in Chihuahua and how they got into Mexico, whose official reason is th
 ## Subheader 4: what it means being mexican
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="/assets/images/asfafsdafasfs.jpg"
   alt="Placeholder for an archival photograph"
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}

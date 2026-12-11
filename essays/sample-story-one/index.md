@@ -7,7 +7,7 @@ kicker: "Sample Essay"
 summary: "the true reason why he left his town in World War One."
 thumbnail: /assets/images/immigration_collage.jpg
 thumbnail-position: 53% center
-lead-image: /essays/template/images/placeholder.svg
+lead-image: /assets/images/sfsfsfsf.jpg
 lead-image-alt: "Placeholder for a photograph or object that introduces the family migratoin story"
 lead-image-caption: "Sample placeholder. Describe the photograph or object and cite its source, for example: Courtesy of the family, 1985."
 position: 1
@@ -22,12 +22,9 @@ and that's why my great-great-great grandfather moved out to mexico.
 
 ## Personal context and impact on family 
 
-{% include essay/audio.html
-  file="/essays/template/audio/sample-clip.wav"
-  caption="Sample placeholder. A family member describes the decision to leave home. Interview by the student, City, Month Day, Year."
-%}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+
+
 
 If great-great-great-grandfather hadn't gone to Mexico, I would be in the US because my parents want to Chihuahua. Like, my great-great-grandfather was working with the government, and at this time he was very scared of his boss and what he would do if he didn’t listen. Including that he very much was a family man and the most wealthy in Chihuahua, which my family remembered; he had gold bars hidden away until someone stole them away. Because of the fact that he still did terrible things at the end of his life. Later on, when he gave it away to his sister, they broke in and stole everything, almost killing him in the process. But that is beside the point when I am talking about my family's side of history, which is the darkest one of all.
 
@@ -35,9 +32,9 @@ If great-great-great-grandfather hadn't gone to Mexico, I would be in the US bec
 ## Meaningful object, song, food 
 
  {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="/assets/images/ssfsfsfsf.jpg"
   alt="Placeholder for a photograph of an important object or place"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+  caption="this is what my people used to eat and still eat today called treviso saled."
 %}
 
  When trying to jump to the conclusion, why did they really move out of Italy from what I learned and what my grandparents have told? Was it to ensure the safety of their children and that they were the poorest of the town? They did not have much, but the only thing they had was family, and my great-great-great-grandfather loved them so much. To me, in my 20s, I love my family even though they have their flaws; that’s why they're called family. There are no words that I can use to describe how I truly feel about them, but my mind and body love them truly; that’s why it’s really impactful, and one of the reasons I am at UNM is because of their choices. Knowing that making hard choices may not have been the best back then, but it really helped me out a whole lot now in days.
@@ -45,7 +42,7 @@ If great-great-great-grandfather hadn't gone to Mexico, I would be in the US bec
 ## Identity and place in US society 
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="/assets/images/sfsf.jpg"
   alt="Placeholder for an archival photograph"
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}

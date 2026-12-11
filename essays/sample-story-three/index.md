@@ -5,9 +5,9 @@ student: "jesus"
 course: "US Immigration History, Fall 2026"
 kicker: "Sample Essay"
 summary: "my great-great-grandfather working with the government while in Mexican Revolution."
-thumbnail: /assets/images/immigration_collage.jpg
+thumbnail: /assets/images/mar09_villa_and_elpaso_250.jpg.jpg
 thumbnail-position: 100% center
-lead-image: /essays/template/images/placeholder.svg
+lead-image: /assets/images/mar09_villa_and_elpaso_250.jpg.jpg
 lead-image-alt: "Placeholder for a photograph or object that introduces the family"
 lead-image-caption: "Sample placeholder. Describe the photograph or object and cite its source, for example: Courtesy of the family, 1979."
 position: 3
@@ -32,9 +32,9 @@ Use a sentence or two to introduce the clip and explain why you chose it.
 There is the piece of paper kept; it’s extremely fragile. If I took a picture, it would be gone because when reading the newspaper describing it, it says he was in fact hanged, not killed by a drunk in the street: “(Pedro de Jesús Maldonado Lucero) died on February 11, 1937, from severe head and body injuries after being apprehended and beaten during anti-Catholic persecution in Chihuahua, Mexico,” which is a really sad thing because the man who ordered those is my great-great-grandfather and it’s a story after learning I can’t even look him in his eyes. But he was forced to because there is a working theory that the Mexican dictator was scared of religion because of what happened in Germany in World War 2. What a really crazy fact to think about, but still, he was still very much an evil man. 
 
 {% include essay/figure.html
-  image="/essays/template/images/placeholder.svg"
+  image="/assets/images/asfafsfsfa.jpg"
   alt="Placeholder for a photograph of an important object or place"
-  caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
+  caption="jesus maldonado that is his picture."
 %}
 
 ## What this project taught me

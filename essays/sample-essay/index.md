@@ -21,9 +21,9 @@ summary: "from a small part of italy was called treviso."
 
 # Main image: a photograph or object that introduces your family.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: images/qzfong.jpg
-lead-image-alt: "Black-and-white photograph of a smiling man in a buttoned jacket holding a baby in one arm and a straw hat in the other."
-lead-image-caption: "Sample text."
+lead-image: assets/images/sfsfsfsfsfssws.jpg
+lead-image-alt: "/assets/images/sfsfsfsfsfssws.jpg."
+lead-image-caption: "treviso back then ."
 
 
 # To hide an unfinished essay from the home page, remove the # in front of the next line
@@ -47,13 +47,6 @@ And now, almost in the modern day, in 1993, my parents- to them, it was really t
 
 
 
-
-{% include essay/audio.html
-  file="audio/sample-clip.wav"
-  caption="10-25 words: who is speaking, what they describe, and a citation. Interview by Your Name, City, Month Day, Year."
-%}
-
-Use a sentence or two here to introduce the clip and say why you chose it.
 
 ## Subheader 3: Object of importance 
 
