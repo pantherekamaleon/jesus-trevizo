@@ -4,7 +4,7 @@ title: "my perents"
 student: "jesus"
 course: "US Immigration History, Fall 2026"
 kicker: "Sample Essay"
-summary: "A placeholder essay showing how a family story about community, tradition, and settling in might be organized."
+summary: "story of my parents."
 thumbnail: /assets/images/immigration_collage.jpg
 thumbnail-position: 50% center
 thumbnail-zoom: 1.9

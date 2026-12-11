@@ -4,7 +4,7 @@ title: "deeper dive to my great-greatgrandfather he left treviso"
 student: "jesus"
 course: "US Immigration History, Fall 2026"
 kicker: "Sample Essay"
-summary: "A placeholder essay showing how a family story about migrating for economic opportunity might be organized."
+summary: "the true reason why he left his town in World War One."
 thumbnail: /assets/images/immigration_collage.jpg
 thumbnail-position: 53% center
 lead-image: /essays/template/images/placeholder.svg

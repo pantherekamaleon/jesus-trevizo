@@ -4,7 +4,7 @@ title: "my family in mexico"
 student: "jesus"
 course: "US Immigration History, Fall 2026"
 kicker: "Sample Essay"
-summary: "A placeholder essay showing how a family story about leaving because of conflict and rebuilding across generations might be organized."
+summary: "my great-great-grandfather working with the government while in Mexican Revolution."
 thumbnail: /assets/images/immigration_collage.jpg
 thumbnail-position: 100% center
 lead-image: /essays/template/images/placeholder.svg
