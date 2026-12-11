@@ -1,6 +1,6 @@
 ---
 layout: essay
-title: "imggrations"
+title: "deeper dive to my great-greatgrandfather he left treviso"
 student: "jesus"
 course: "US Immigration History, Fall 2026"
 kicker: "Sample Essay"
@@ -13,11 +13,12 @@ lead-image-caption: "Sample placeholder. Describe the photograph or object and c
 position: 1
 ---
 
-I am going to tell about how immigrants passed through the border and how they did in the first, and how they felt going through it. Which this person is really close to me which i can not name who they are since. They are not comfortable sharing their name, but their story told is 100 percent anecdotal data. Interviewed couple times and telling you in my words what’s here story. Some of the story I won’t be telling since she is not comfortable talking about it.  
+There is no official andoicaL evidence supporting am just seeing from history from World War One and draw a more reasonable conclusion  
 
 ## The journey: Historical context and impacts 
 
-This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 150-225 words.
+When we're talking about my family migration story it has to go back around World War One when my great-great-great-grandfather when he was in village called Treviso which is a very small part of what today is now in part of Italy. It used to be ruled by six very powerful countries: Celtic/Veneti settlement when they just started and 89 BC Roman municipality, then  Republic of Venice (1339–1797), Napoleonic France, and the Austrian/Habsburg Empire (1815–1866) before joining united Italy in 1866. 1866, but after that year they let go of it becoming a part of Italy, which they agreed to let go of because the revolutionary campaigns ended centuries of Habsburg dominance in parts of Italy and set up French-influenced states and client republics. Which is why they were now part of Italy when World War One started, and the middle of it was Treviso the town.
+and that's why my great-great-great grandfather moved out to mexico.
 
 ## Personal context and impact on family 
 
@@ -39,7 +40,7 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
   caption="Sample placeholder. Describe what the image shows, why it matters to the story, and where it came from."
 %}
 
- This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 150-227 words. 
+ When trying to jump to the conclusion, why did they really move out of Italy from what I learned and what my grandparents have told? Was it to ensure the safety of their children and that they were the poorest of the town? They did not have much, but the only thing they had was family, and my great-great-great-grandfather loved them so much. To me, in my 20s, I love my family even though they have their flaws; that’s why they're called family. There are no words that I can use to describe how I truly feel about them, but my mind and body love them truly; that’s why it’s really impactful, and one of the reasons I am at UNM is because of their choices. Knowing that making hard choices may not have been the best back then, but it really helped me out a whole lot now in days.
  
 ## Identity and place in US society 
 
@@ -49,18 +50,18 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 150-225 words. 
+I can try on their behalf to describe what they used to live in Treviso. From what I can understand. Is they don’t like outsiders, including it was made from noble so I really think they're proud of who they were and what they stand for. But I really think they closely resemble a similar story when they were reading the US immigration story. Is about Angel Island; they were trapped inside of a island from which they wanted to go in to the US. Just like my great-great-great-grandfather wanted to get out of Treviso to just get a better future for them. To get rich and not to worry about food is going to be in a table. Like in island 6, “Everyone says traveling to North America is a pleasure; I suffered misery.” So I say it’s pretty similar in that they wanted to go and to get a better future.  
 
 ## What this project taught me
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+All of this really taught me that sacrifice isn't the easiest thing to do, but sometimes it's necessary, and I really hope I never have to decide to move out. I really hope in the future I have a good job and a stable income, not living paycheck to paycheck all alone with nobody to help me in my time of need.  
 
 ## References
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Student Name. City, Month Day, Year.
+from my family
 
 ### Secondary sources
 
-Sample citations go here, in Chicago style.
+Nauman, Russell. “Room 105: Section N6: Angel Island Immigration Station - San Francisco.” AIISF, AIISF, 5 June 2026, www.aiisf.org/poetryfinder/105n6.
