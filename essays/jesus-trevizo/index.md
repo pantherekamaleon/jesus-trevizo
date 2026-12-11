@@ -21,7 +21,7 @@ summary: "My family immgration and how they started"
 
 # Main image: a photograph or object that introduces your family migration story.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: essays/jesus-trevizo/images/placeholder.svg
+lead-image: assets/images/caption.jpg
 lead-image-alt: "the place when it started"
 lead-image-caption: "this house is the first stop and only place they only had when immgrated."
 
