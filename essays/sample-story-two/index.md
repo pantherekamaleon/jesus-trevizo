@@ -62,8 +62,8 @@ What this project taught is how people can be so cruel and justify it for whatev
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Student Name. City, Month Day, Year.
+my family
 
 ### Secondary sources
 
-Sample citations go here, in Chicago style.
+The Anti-Mexican Origins of the Criminalization of Undocumented Entry under the Mccarran-Walter Act of 1952 by S. Deborah Kang :: SSRN, papers.ssrn.com/sol3/papers.cfm?abstract_id=4339698. Accessed 11 Dec. 2026.
