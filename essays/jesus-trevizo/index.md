@@ -46,14 +46,14 @@ lead-image-caption: "this house is the first stop and only place they only had w
 {% endcomment %}
 
 
-This is a deep dive on how my parents immigrated in great detail, which explains how they did it and why they did it. Which also contains some details left out and how they grew up and how difficult being in Mexico was and what they wished they could really have. When they got the opportunity if they want to go to Mexico.
+This is a deep dive on how my parents immigrated in great detail, which explains how they did it and why they did it. It also contains some details left out and how they grew up and how difficult being in Mexico was and what they wished they could really have. When they got the opportunity if they want to go to Mexico.
 
 
 ## Subheader 1: how they immigrated and why
 
 
 
-How my family migrated: the reason is to get better opportunities and money. They decided they would hide in a truck and hide from the border patrol, and after a couple more hours they got it out of the truck from what they were hiding from, and they were in America, which is the height of US immigration, which was passed down from Bill Clinton in 1996; the reason was “crack down on illegal immigration at the border, in the workplace, and in the criminal justice system,” which they believed at that time, they where stealing Americans jobs.
+How my family migrated: the reason is to get better opportunities and money. They decided they would hide in a truck and hide from the border patrol, and after a couple more hours they got out of the truck from what they were hiding from, and they were in America, which is the height of US immigration, which was passed down from Bill Clinton in 1996; the reason was “crack down on illegal immigration at the border, in the workplace, and in the criminal justice system,” which they believed at that time, they were stealing Americans' jobs.
 
 
 
@@ -93,12 +93,12 @@ They used in Chihuahua and how they got into Mexico, whose official reason is th
   caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
 %}
 
-What it really means to be a Mexican, and to my family thier is a lot of thing to be proud of. Like the food, culture, music, and what we want through to me is all that, but to be proud that this community had a compass. In all my family life, they loved dancing to their music, and almost every day they do karaoke to Vicente Fernández. And their food is the most delicious food I have tasted; whoever made it is a genius. The communities, in their core of mexican, are some of the proudest people I have ever met. 
+What it really means to be a Mexican, and to my family, there are a lot of things to be proud of. Like the food, culture, music, and what we want through to me is all that, but to be proud that this community had a compass. In all my family life, they loved dancing to their music, and almost every day they do karaoke to Vicente Fernández. And their food is the most delicious food I have tasted; whoever made it is a genius. The communities, at their core Mexican, are some of the proudest people I have ever met.
 
 
 ## Subheader 5: What this project taught me 
 
- When typing all of this and learning how proud my own family is, it is extremely good to know that. My family is like this, and what they liked makes me closer to the Mexican side of myself 
+ When typing all of this and learning how proud my own family is, it is extremely good to know that. My family is like this, and what they liked makes me closer to the Mexican side of myself. 
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
