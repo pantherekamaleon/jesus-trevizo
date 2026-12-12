@@ -12,7 +12,7 @@ lead-image-alt: "Placeholder for a photograph or object that introduces the fami
 lead-image-caption: "Sample placeholder. Describe the photograph or object and cite its source, for example: Courtesy of the family, 1979."
 position: 3
 ---
-
+## The journey, an object, and a sense of home
 I'm going to try to talk about my great-great-grandfather, when he was in Mexico, about what he did while he was in Mexico because some of the detail. What I am going to describe is about the Mexican Revolution. The reason why is simply because he was a government official during the Mexican Revolution. At this time, a lot happened; some things are very nice; most of it is really bad and maybe not something I should write about. Some of the details I can not disclose about who this man is and what this man is due to privacy reasons. Including there are some names I will say later on the page, but it’s people that my great-great-grandfather has killed.
 ## Conflict, displacement, and resettlement
 
