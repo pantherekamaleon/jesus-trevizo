@@ -21,7 +21,7 @@ summary: "from a small part of italy was called treviso."
 
 # Main image: a photograph or object that introduces your family.
 # Upload your image into the "images" folder next to this file, then type its file name below.
-lead-image: /assets/images/sfsfsfsfsfssws.jpg
+lead-image: /assets/images/ridsgh.jpeg
 lead-image-alt: "/assets/images/sfsfsfsfsfssws.jpg."
 lead-image-caption: "treviso back then ."
 
