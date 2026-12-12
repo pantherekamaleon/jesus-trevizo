@@ -5,7 +5,7 @@ student: "jesus"
 course: "US Immigration History, Fall 2026"
 kicker: "Sample Essay"
 summary: "the true reason why he left his town in World War One."
-thumbnail: /assets/images/immigration_collage.jpg
+thumbnail: /aassets/images/sfsfsfsfsfssws.jpg
 thumbnail-position: 53% center
 lead-image: /assets/images/sfsfsfsf.jpg
 lead-image-alt: "Placeholder for a photograph or object that introduces the family migratoin story"
