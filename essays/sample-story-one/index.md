@@ -23,8 +23,13 @@ and that's why my great-great-great grandfather moved out to mexico.
 ## Personal context and impact on family 
 
 
+## In their own words
+{% include essay/video.html
+  url="https://www.youtube.com/watch?v=tTV3OmcBtgw"
+  caption="Who is speaking, what they describe, and your citation."
+%}
 
-
+the reason why he left the treviso.
 
 If great-great-great-grandfather hadn't gone to Mexico, I would be in the US because my parents want to Chihuahua. Like, my great-great-grandfather was working with the government, and at this time he was very scared of his boss and what he would do if he didn’t listen. Including that he very much was a family man and the most wealthy in Chihuahua, which my family remembered; he had gold bars hidden away until someone stole them away. Because of the fact that he still did terrible things at the end of his life. Later on, when he gave it away to his sister, they broke in and stole everything, almost killing him in the process. But that is beside the point when I am talking about my family's side of history, which is the darkest one of all.
 

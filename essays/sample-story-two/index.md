@@ -24,13 +24,12 @@ This is my family and their version, and some of it's really I will not go too d
 All I am going to really talk about is how my family was in Mexico. what the really brought to them including that they crossed the border, what they faced in that time and US how they're dealing with illegal immigration and how predatory it is. Which was passed down and signed into law by President Bill Clinton on September 30, 1996, which is a modification of the 1952 McCarran-Walter Act, which is extremely bad as it is. This foreshadows that the higher-ups just want something from Mexico and it’s extremely sad to see it. Is extremely sad but not that surprising the elites just wanted some money in the end which is another foreshadowing. 
 
 ## In their own words
-
-{% include essay/audio.html
-  file="/essays/template/audio/sample-clip.wav"
-  caption="Sample placeholder. A family member remembers their first months in a new community. Interview by the student, City, Month Day, Year."
+{% include essay/video.html
+  url="(https://www.youtube.com/watch?v=iKHl__BEsD0&t=37s)"
+  caption="Who is speaking, what they describe, and your citation."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+it's a deep exlpantiona really why the pushed this bill
 
 ## The journey, an object, and a sense of home
 

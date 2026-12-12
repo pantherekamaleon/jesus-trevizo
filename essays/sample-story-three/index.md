@@ -19,13 +19,12 @@ I'm going to try to talk about my great-great-grandfather, when he was in Mexico
 In 1915, around there my great-great-grandpa was a government of Chihuahua, so he was responsible for people who lived in this land at the time, which his boss. The capital of Mexico named Porfirio Díaz dictator was in office at this time, and he was the most. To be blunt, very evil; he tried to maximize profits more than people. Fun fact: La Cucaracha was calling him a bug. Which is really funny, but he was a very evil man who my great-great-grandpa had to work with. He had to kill people because his boss said so, or else he would be killed too, as Jesus Maldatho, who is a religious man and too Mexican, called him a saint. If you search him up, it will tell you he got killed by an anti-Catholic persecution man. But my family said he got hanged. 
 
 ## In their own words
-
-{% include essay/audio.html
-  file="/essays/template/audio/sample-clip.wav"
-  caption="Sample placeholder. A family member recalls leaving home and arriving somewhere new. Interview by the student, City, Month Day, Year."
+{% include essay/video.html
+  url="https://www.youtube.com/watch?v=GuGTDYouUU8"
+  caption="Who is speaking, what they describe, and your citation."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+this is the mexican revolution which is my ancters resorbable for sorta.
 
 ## The journey, an object, and a sense of home
 
